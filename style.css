@@ -14,3 +14,12 @@ footer{padding:32px 0 56px;text-align:center;color:var(--muted);font-size:14px}
 table{border-collapse:collapse;width:100%}
 td{padding:8px 0;vertical-align:top;border-bottom:1px solid #2a2f5a}
 td:first-child{color:var(--muted);width:120px}
+.games{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:16px}
+.game{background:#1f2448;border-radius:14px;padding:18px}
+.game img,.game .art{display:block;width:120px;height:120px;object-fit:contain;margin:0 auto 12px}
+.game h3{margin:0 0 8px;font-size:18px}
+.game p{margin:0;font-size:15px;color:var(--muted)}
+.badge{display:inline-block;margin-left:6px;padding:1px 8px;border-radius:999px;background:#2c3470;color:var(--accent);font-size:12px;font-weight:500;vertical-align:middle}
+.art{display:flex;flex-wrap:wrap;justify-content:center;align-content:center;gap:5px}
+.hexes i{width:34px;height:38px;background:var(--c);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+.blocks i{width:20px;height:20px;border-radius:5px;background:var(--c)}
